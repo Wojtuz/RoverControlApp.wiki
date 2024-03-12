@@ -1,5 +1,5 @@
 MQTT Gyroscope
-This sends a JSON-serialized message across MQTT to control rover, defined as such:
+This sends a JSON-serialized message across MQTT, defined as such:
 
 public class GyroscopeSensorOutput
 {
